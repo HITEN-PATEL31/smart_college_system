@@ -1,0 +1,23 @@
+{
+  "name": "college-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "White-label, admin-customizable College Management Portal (React + Express + PostgreSQL)",
+  "type": "module",
+  "workspaces": ["backend", "frontend"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "install:all": "npm install",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w frontend",
+    "start": "npm run start -w backend",
+    "db:init": "node scripts/db-init.mjs",
+    "db:demo": "node scripts/db-init.mjs --demo",
+    "db:migrate": "node scripts/db-init.mjs --migrate",
+    "db:reset": "node scripts/db-init.mjs --demo --reset",
+    "db:build-demo": "node scripts/build-demo-sql.mjs",
+    "db:demo-full": "node scripts/seed-full-demo.mjs",
+    "test": "npm test -w backend",
+    "audit": "npm audit --omit=dev"
+  }
+}
